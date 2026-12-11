@@ -1,8 +1,13 @@
+
 /* ---------- General Styles ---------- */
 body {
   background-color: #e9eef5;
   font-family: Roboto, sans-serif;
   margin: 0;
+}
+
+.app {
+  width: 100%;
 }
 
 /* ---------- Modal Layout ---------- */
@@ -93,10 +98,15 @@ button:active {
 }
 
 /* ---------- Layout ---------- */
+.course-buttons,
 .semester-buttons {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 15px;
+}
+
+.course-buttons button:last-child {
+  grid-column: 1 / -1;
 }
 
 .track-buttons {
@@ -336,6 +346,352 @@ td:first-child {
   color: #e2e8f0;
 }
 
+/* ==========================================
+   FIXED ACTION MODAL BUTTON ALIGNMENT
+========================================== */
+.action-modal {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+}
+
+.action-modal .subtitle {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.action-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.action-buttons button {
+  width: auto;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+/* ==========================================
+   SUBJECT AND TYPE COLUMN WIDTH
+========================================== */
+.table-container th:nth-child(2),
+.table-container td:nth-child(2) {
+  min-width: 170px;
+  width: 170px;
+}
+
+.table-container td:nth-child(2) input,
+.table-container td:nth-child(2) select {
+  width: 145px;
+  max-width: none;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.table-container td:nth-child(2) .subject-name {
+  width: 145px;
+  max-width: none;
+}
+
+.table-container th:nth-child(3),
+.table-container td:nth-child(3) {
+  min-width: 90px;
+  width: 90px;
+}
+
+/* ==========================================
+   OTHER CALCULATOR
+========================================== */
+
+.other-calculator {
+  width: 95%;
+  max-width: 1600px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #1f2937;
+  color: #e2e8f0;
+  border-radius: 18px;
+  box-sizing: border-box;
+}
+
+.other-calculator h2,
+.other-calculator h3,
+.other-calculator h4 {
+  color: #f8fafc;
+}
+
+.other-intro {
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin-top: -15px;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.other-section {
+  background: #273548;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  box-sizing: border-box;
+}
+
+.other-section h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.other-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.other-subject-table {
+  min-width: 1150px;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.other-subject-table th {
+  background: #172334;
+}
+
+.other-subject-table td {
+  color: #e2e8f0;
+  padding: 9px 7px;
+}
+
+.other-subject-table input {
+  width: 105px;
+  max-width: 105px;
+}
+
+.other-subject-table .other-subject-name {
+  width: 155px;
+  max-width: 155px;
+}
+
+.other-subject-table .other-type-input {
+  width: 115px;
+  max-width: 115px;
+}
+
+.other-subject-table .other-credit-input {
+  width: 75px;
+  max-width: 75px;
+}
+
+.other-subject-table .other-remove-row {
+  background: #7f1d1d;
+  padding: 8px 12px;
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+.other-button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.other-primary-btn {
+  background: #334e68;
+  border: 1px solid #64748b;
+}
+
+.other-secondary-btn {
+  background: #475569;
+}
+
+.other-danger-btn {
+  background: #7f1d1d;
+}
+
+.other-settings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.other-setting {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #e2e8f0;
+  font-size: 13px;
+}
+
+.other-setting input,
+.other-setting select {
+  max-width: 100%;
+  width: 100%;
+  text-align: left;
+}
+
+.other-help {
+  color: #cbd5e1;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 8px 0 0;
+}
+
+.other-grade-table {
+  width: 100%;
+  min-width: 450px;
+  border-collapse: collapse;
+}
+
+.other-grade-table th,
+.other-grade-table td {
+  padding: 9px;
+  text-align: center;
+}
+
+.other-grade-table input {
+  width: 100%;
+  max-width: 130px;
+}
+
+.other-grade-table .other-grade-name {
+  max-width: 100px;
+}
+
+.other-passing-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.other-radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.other-radio-option input {
+  width: auto;
+  max-width: none;
+}
+
+.other-component-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.other-component-checks label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.other-component-checks input {
+  width: auto;
+  max-width: none;
+}
+
+.other-group-card {
+  background: rgba(15,23,42,0.5);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 10px;
+  padding: 15px;
+  margin: 12px 0;
+}
+
+.other-group-card h4 {
+  margin: 0 0 10px;
+}
+
+.other-group-card input[type="text"],
+.other-group-card input[type="number"] {
+  max-width: 180px;
+  text-align: left;
+}
+
+.other-group-card .other-group-remove {
+  padding: 7px 10px;
+  font-size: 12px;
+  background: #7f1d1d;
+}
+
+.other-result-card {
+  margin: 25px auto;
+  padding: 22px;
+  max-width: 360px;
+  background: #334155;
+  border-radius: 14px;
+  text-align: center;
+  border-left: 5px solid #6366f1;
+}
+
+.other-result-value {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 8px 0;
+  color: white;
+}
+
+.other-status {
+  padding: 12px 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+  line-height: 1.5;
+  font-size: 13px;
+}
+
+.other-status.error {
+  background: rgba(153,27,27,0.25);
+  border: 1px solid #b91c1c;
+  color: #fecaca;
+}
+
+.other-status.success {
+  background: rgba(21,128,61,0.2);
+  border: 1px solid #15803d;
+  color: #bbf7d0;
+}
+
+.other-results-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+}
+
+.other-results-table th,
+.other-results-table td {
+  padding: 10px;
+  border: 1px solid #475569;
+  text-align: center;
+  color: #e2e8f0;
+}
+
+.other-results-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.other-back-btn {
+  margin-top: 15px;
+}
+
 /* ---------- Mobile Screens ---------- */
 @media (max-width: 768px) {
   h1 {
@@ -377,73 +733,6 @@ td:first-child {
   .sgpa-card {
     max-width: 80%;
   }
-}
-
-
-/* ==========================================
-   FIXED ACTION MODAL BUTTON ALIGNMENT
-========================================== */
-
-.action-modal {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 0;
-}
-
-.action-modal .subtitle {
-  width: 100%;
-  text-align: center;
-  margin-bottom: 60px;
-}
-
-.action-buttons {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  gap: 15px;
-  width: 100%;
-}
-
-.action-buttons button {
-  width: auto;
-  white-space: nowrap;
-  flex: 0 0 auto;
-}
-
-
-/* ==========================================
-   INCREASE SUBJECT COLUMN WIDTH
-   Applies to all semesters and degree types
-========================================== */
-
-.table-container th:nth-child(2),
-.table-container td:nth-child(2) {
-  min-width: 170px;
-  width: 170px;
-}
-
-.table-container td:nth-child(2) input,
-.table-container td:nth-child(2) select {
-  width: 145px;
-  max-width: none;
-  min-width: 0;
-  box-sizing: border-box;
-}
-
-.table-container td:nth-child(2) .subject-name {
-  width: 145px;
-  max-width: none;
-}
-
-
-/* ==========================================
-   MOBILE RESPONSIVENESS
-========================================== */
-
-@media (max-width: 768px) {
 
   .action-buttons {
     flex-direction: column;
@@ -468,21 +757,31 @@ td:first-child {
   .table-container td:nth-child(2) .subject-name {
     width: 125px;
   }
-}
 
-
-/* ---------- Slightly Wider Type Column ---------- */
-
-.table-container th:nth-child(3),
-.table-container td:nth-child(3) {
-  min-width: 90px;
-  width: 90px;
-}
-
-@media (max-width: 768px) {
   .table-container th:nth-child(3),
   .table-container td:nth-child(3) {
     min-width: 80px;
     width: 80px;
+  }
+
+  .other-calculator {
+    width: 98%;
+    padding: 15px 10px;
+  }
+
+  .other-section {
+    padding: 14px 10px;
+  }
+
+  .other-settings-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .other-button-row button {
+    width: 100%;
+  }
+
+  .other-passing-options {
+    flex-direction: column;
   }
 }
